@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  db:
+    image: ankane/pgvector
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: HIGHjump308
+      POSTGRES_DB: ragdb
+    ports:
+      - "5431:5431"
+
+  ollama:
+    image: ollama/ollama
+    ports:
+      - "11434:11434"
